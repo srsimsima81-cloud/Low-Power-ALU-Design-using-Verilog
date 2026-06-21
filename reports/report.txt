@@ -1,0 +1,80 @@
+# LOW-POWER ALU DESIGN USING VERILOG
+
+## Project Title:
+
+Low-Power ALU (Arithmetic Logic Unit) Design using Verilog
+
+## Objective:
+
+Design and verify a parameterized low-power ALU supporting arithmetic and logical operations while demonstrating operand isolation and low-power RTL concepts.
+
+## Tool Chain:
+
+* Visual Studio Code
+* Icarus Verilog
+* GTKWave
+* Verilog HDL
+
+## Design Specifications:
+
+Data Width      : 8-bit (parameterizable)
+Opcode Width    : 4-bit
+Operations      : 11
+Low-Power Mode  : Enable-based operand isolation
+
+## Supported Operations:
+
+0000 : ADD
+0001 : SUB
+0010 : AND
+0011 : OR
+0100 : XOR
+0101 : NOT A
+0110 : Shift Left
+0111 : Shift Right
+1000 : Increment A
+1001 : Decrement A
+1010 : Compare A and B
+
+## Flags:
+
+Zero Flag
+Carry Flag
+Overflow Flag
+Negative Flag
+
+## Low-Power Technique:
+
+Operand isolation is implemented using an enable signal. When enable = 0, the operands are forced to zero, reducing unnecessary switching activity.
+
+## Simulation Results:
+
+ADD            : PASS
+SUB            : PASS
+AND            : PASS
+OR             : PASS
+XOR            : PASS
+NOT            : PASS
+SHIFT LEFT     : PASS
+SHIFT RIGHT    : PASS
+INCREMENT      : PASS
+DECREMENT      : PASS
+COMPARE        : PASS
+LOW POWER MODE : PASS
+
+## Waveform Verification:
+
+Signals verified:
+
+* A
+* B
+* opcode
+* result
+* carry
+* zero
+* negative
+* enable
+
+## Conclusion:
+
+The low-power ALU successfully performs arithmetic and logical operations while demonstrating basic power optimization concepts suitable for VLSI and digital design applications.

@@ -1,0 +1,38 @@
+# Simulation executables
+alu_sim
+*.out
+*.exe
+
+# Waveform files
+*.vcd
+*.fst
+
+# GTKWave save files
+*.gtkw
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# VS Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Synthesis outputs
+*.rpt
+*.jou
+*.str
+*.pb
+
+# Vivado generated files
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.runs/
+
